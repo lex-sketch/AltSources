@@ -146,7 +146,7 @@
                     "date": "2026-11-28T12:10:30-08:00",
                     "size": 43000,
                     "downloadURL": "https://github.com/lex-sketch/Canvas-Prioritizer-iOS-app/releases/download/v1.0.5/ToDo.ipa",
-                    "localizedDescription": "AltStore compatibility fixes."
+                    "localizedDescription": "Login Screen fixes."
                 },
                 {
                     "version": "1.0.4",

@@ -198,12 +198,12 @@
         {
             "title": "ToDo Canvas Prioritizer Now Available!",
             "identifier": "new_feature",
-            "caption": "I",
+            "caption": "Download Today!",
             "date": "2023-03-15",
             "tintColor": "#5CA399",
             "imageURL": "https://example.com/new_feature_image.png",
             "notify": true,
-            "url": "https://example.com/new_feature_details"
+            "url": "https://solomonrca.org"
          }
     ]
 }

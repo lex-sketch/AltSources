@@ -18,7 +18,7 @@
             "developerName": "Lex Mackey",
             "subtitle": "Live Activity Functionality Test",
             "localizedDescription": "App that tests the functionality of Apple's Live Banner feature and the settings available to control it.",
-            "iconURL": "https://raw.githubusercontent.com/lex-sketch/Live-Banner-App/refs/heads/main/Live-Activity-Light1024.png",
+            "iconURL": "https://pub-755cc5000aaa475e930081ed032b4680.r2.dev/livebannerapp/Live-Activity-Light1024.png",
             "tintColor": "#5CA399",
             "screenshots": [
                 "https://example.com/myapp_portrait_screenshot1.png",

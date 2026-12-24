@@ -119,7 +119,12 @@
                     "localizedDescription": "Initial release.",
                     "size": 79821
                 }
-            ]
+            ],
+            "appPermissions": {
+                  "entitlements": ["get-task-allow"],
+                  "com.apple.security.application-groups",
+                  "privacy": {}
+            }
         },
         {
             "name": "ToDo!",

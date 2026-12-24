@@ -121,8 +121,7 @@
                 }
             ],
             "appPermissions": {
-                  "entitlements": ["get-task-allow"],
-                  "com.apple.security.application-groups",
+                  "entitlements": ["get-task-allow", "com.apple.security.application-groups"],
                   "privacy": {}
             }
         },
